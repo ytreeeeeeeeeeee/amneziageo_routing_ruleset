@@ -306,18 +306,6 @@
     "sourceUrl": "https://www.ea.com/ea-app"
   },
   {
-    "name": "Epic Games Launcher",
-    "executable": "EpicGamesLauncher.exe",
-    "rule": "app:name=EpicGamesLauncher.exe",
-    "sourceUrl": "https://store.epicgames.com/en-US/download"
-  },
-  {
-    "name": "Epic Games Launcher",
-    "executable": "EpicWebHelper.exe",
-    "rule": "app:name=EpicWebHelper.exe",
-    "sourceUrl": "https://store.epicgames.com/en-US/download"
-  },
-  {
     "name": "Equibop",
     "executable": "Equibop.exe",
     "rule": "app:name=Equibop.exe",
